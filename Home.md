@@ -2,12 +2,12 @@
 
 ### Supported Platforms
 * Linux
-* Apple (MAC OS X)
+* Apple (MAC OSX)
 ### System Requirements
 * 64-bit
 * 8 GB (RAM)
 ### Third-party
-Hayai-Annotation Plants includes a third-party software
+Hayai-Annotation Plants requires a third-party software
 
 1. [USEARCH](https://www.drive5.com/usearch/download.html)
    - Please read and accept USEARCH licence agreement 
