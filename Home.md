@@ -34,15 +34,12 @@ wget ftp://ftp.kazusa.or.jp/hayai-annotation/hayai_1.0.tar.gz.md5
 md5sum -c hayai_1.0.tar.gz.md5
 
 # Must return *hayai_1.0.tar.gz.md5: OK*
-
-# Attention USEARCH must be in the directory my_hayai_annotation
-cp <dir>/usearch my_hayai_annotation/
 ```
 
 ### Installing Hayai-Annotation Plants
 
 ```
-# Make sure that usearch is in the same dir you type R
+# In <my_hayai_annotation> directory
 
 $ R
 
@@ -51,9 +48,18 @@ $ R
 
 # Install Hayai-Annotation Plants
 > install.packages("hayai_1.0.tar.gz")
+```
 
-# Running Hayai-Annotation Plants
+### Running Hayai-Annotation Plants
+
+
+```
+# Make sure that usearch is in the same dir you type R
+
+$ R
+
 > hayai()
+# Browser page will open
 ```
 
 ***
