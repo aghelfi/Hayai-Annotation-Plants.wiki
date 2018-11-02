@@ -20,6 +20,8 @@ Hayai-Annotation Plants requires a third-party software
 mv usearch<version> usearch
 ```
 2. [R](https://cran.r-project.org/)
+   - Install R 
+     - select your Platform [Linux or Mac OSX]
 
 ### Obtaining Hayai-Annotation Plants
 
