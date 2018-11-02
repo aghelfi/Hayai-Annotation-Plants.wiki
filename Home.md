@@ -9,7 +9,7 @@
 ### Third-party
 Hayai-Annotation Plants requires a third-party software
 
-1. [USEARCH](https://www.drive5.com/usearch/download.html)
+1. Download [USEARCH](https://www.drive5.com/usearch/download.html)
    - Please read and accept USEARCH licence agreement 
      - select your Platform [Linux or Mac OSX]
      - recommended versions [v10.0.240 or v8.1.1861]
@@ -19,9 +19,8 @@ Hayai-Annotation Plants requires a third-party software
 
 mv usearch<version> usearch
 ```
-2. [R](https://cran.r-project.org/)
-   - Install R 
-     - select your Platform [Linux or Mac OSX]
+2. Install [R](https://cran.r-project.org/)
+   - select your Platform [Linux or Mac OSX]
 
 ### Obtaining Hayai-Annotation Plants
 
