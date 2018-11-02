@@ -42,6 +42,8 @@ cp <dir>/usearch my_hayai_annotation/
 ### Installing Hayai-Annotation Plants
 
 ```
+# Check if usearch is in this dir
+
 $ R
 
 # Instructions to install R-packages dependencies
