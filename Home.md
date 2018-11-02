@@ -16,9 +16,10 @@ Hayai-Annotation Plants includes a third-party software
 
 ```
 # Please change name usearch<version> to usearch
+
 mv usearch<version> usearch
 ```
-* [R](https://cran.r-project.org/)
+2. [R](https://cran.r-project.org/)
 
 #### Obtaining Hayai-Annotation Plants
 
