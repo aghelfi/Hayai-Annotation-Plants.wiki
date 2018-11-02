@@ -1,12 +1,12 @@
 ## Instructions for **Hayai-Annotation Plants v1.0**
 
-#### Supported Platforms
+### Supported Platforms
 * Linux
 * Apple (MAC OS X)
-#### System Requirements
+### System Requirements
 * 64-bit
 * 8 GB (RAM)
-#### Third-party
+### Third-party
 Hayai-Annotation Plants includes a third-party software
 
 1. [USEARCH](https://www.drive5.com/usearch/download.html)
@@ -38,7 +38,7 @@ md5sum -c hayai_1.0.tar.gz.md5
 cp <dir>/usearch my_hayai_annotation/
 ```
 
-## Installing Hayai-Annotation Plants
+### Installing Hayai-Annotation Plants
 
 ```
 $ R
