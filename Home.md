@@ -10,7 +10,7 @@
 Hayai-Annotation Plants includes a third-party software
 
 * [USEARCH](https://www.drive5.com/usearch/download.html)
-Please read and accept USEARCH licence agreement, download v10.0.240
+Please read and accept USEARCH licence agreement [recommended v10.0.240 or v8.1.1861]
 ```
 mv usearch<version> usearch
 ```
