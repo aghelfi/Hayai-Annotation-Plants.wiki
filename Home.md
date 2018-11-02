@@ -1,12 +1,23 @@
-# Instructions
-### Download and Installing **Hayai-Annotation-Plants v1.0**
+## Instructions for **Hayai-Annotation Plants v1.0**
+
 #### Supported Platforms
 * Linux
 * Apple (MAC OS X)
 #### System Requirements
 * 64-bit
 * 8 GB (RAM)
-#### Obtaining Hayai-Annotation-Plants
+#### Third-party
+Hayai-Annotation Plants includes a third-party software
+
+* [USEARCH](https://www.drive5.com/usearch/download.html)
+Please read and accept USEARCH licence agreement, download v10.0.240
+```
+mv usearch<version> usearch
+```
+* [R](https://cran.r-project.org/)
+
+#### Obtaining Hayai-Annotation Plants
+
 ```
 mkdir my_hayai_annotation
 cd my_hayai_annotation
@@ -17,13 +28,22 @@ wget ftp://ftp.kazusa.or.jp/hayai-annotation/hayai_1.0.tar.gz.md5
 md5sum -c hayai_1.0.tar.gz.md5
 
 # Must return *hayai_1.0.tar.gz.md5: OK*
+
+# Attention USEARCH must be in the directory my_hayai_annotation
+cp <dir>/usearch my_hayai_annotation/
 ```
-## Third-party
-Hayai-Annotation Plants includes a third-party software
 
-* [USEARCH](https://www.drive5.com/usearch/download.html)
-Please read and accept USEARCH licence agreement, download v10.0.240
-* [R](https://cran.r-project.org/)
+## Installing Hayai-Annotation Plants
 
-* Install R-packages ('shiny', 'DT')
+```
+$ R
 
+# Instructions to install R-packages dependencies
+> install.packages(c('shiny', 'DT'))
+
+# Install Hayai-Annotation Plants
+> install.packages("hayai_1.0.tar.gz")
+
+# Running Hayai-Annotation Plants
+> hayai()
+```
