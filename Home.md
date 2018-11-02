@@ -21,7 +21,7 @@ mv usearch<version> usearch
 ```
 2. [R](https://cran.r-project.org/)
 
-#### Obtaining Hayai-Annotation Plants
+### Obtaining Hayai-Annotation Plants
 
 ```
 mkdir my_hayai_annotation
