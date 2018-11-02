@@ -9,9 +9,13 @@
 #### Third-party
 Hayai-Annotation Plants includes a third-party software
 
-* [USEARCH](https://www.drive5.com/usearch/download.html)
-Please read and accept USEARCH licence agreement [recommended v10.0.240 or v8.1.1861]
+1. [USEARCH](https://www.drive5.com/usearch/download.html)
+   - Please read and accept USEARCH licence agreement 
+     - select your Platform [Linux or Mac OSX]
+     - recommended versions [v10.0.240 or v8.1.1861]
+
 ```
+# Please change name usearch<version> to usearch
 mv usearch<version> usearch
 ```
 * [R](https://cran.r-project.org/)
@@ -47,3 +51,5 @@ $ R
 # Running Hayai-Annotation Plants
 > hayai()
 ```
+
+***
