@@ -42,7 +42,7 @@ cp <dir>/usearch my_hayai_annotation/
 ### Installing Hayai-Annotation Plants
 
 ```
-# Check if usearch is in this dir
+# Make sure that usearch is in the same dir you type R
 
 $ R
 
