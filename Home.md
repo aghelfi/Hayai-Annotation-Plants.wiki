@@ -58,6 +58,8 @@ $ R
 
 $ R
 
+> library(shiny)
+> library(hayai)
 > hayai()
 # Browser page will open
 ```
