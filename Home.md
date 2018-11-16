@@ -22,19 +22,16 @@ mv usearch<version> usearch
 2. Install [R](https://cran.r-project.org/)
    - select your Platform [Linux or Mac OSX]
 
-### Obtaining Hayai-Annotation Plants
-
-Download file from GitHub
-
-### Installing Hayai-Annotation Plants
+### Obtaining and Installing Hayai-Annotation Plants
 
 ```
-# In <my_hayai_annotation> directory
+# After installing R
 
 $ R
 
-# Install Hayai-Annotation Plants
-> install.packages("hayai_1.0.tar.gz")
+> install.packages("devtools")
+> library(devtools)
+> install_github("kdri-genomics/Hayai-Annotation-Plants")
 
 # Install database
 > library(hayai)
