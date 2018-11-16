@@ -24,7 +24,7 @@ mv usearch<version> usearch
 
 ### Obtaining Hayai-Annotation Plants
 
-Download zip file from GitHub
+Download file from GitHub
 
 ### Installing Hayai-Annotation Plants
 
@@ -37,6 +37,7 @@ $ R
 > install.packages("hayai_1.0.tar.gz")
 
 # Install database
+> library(hayai)
 > db()
 ```
 
