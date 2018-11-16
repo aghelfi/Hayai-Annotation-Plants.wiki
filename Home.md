@@ -55,3 +55,7 @@ $ R
 ```
 
 ***
+### Sample Test
+
+##### Arabidopsis thaliana representative peptide sequences 
+###### [Araport11_genes.201606.pep.repr.fasta.gz](https://www.araport.org/downloads/Araport11_Release_201606/annotation)
