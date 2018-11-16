@@ -24,17 +24,7 @@ mv usearch<version> usearch
 
 ### Obtaining Hayai-Annotation Plants
 
-```
-mkdir my_hayai_annotation
-cd my_hayai_annotation
-wget ftp://ftp.kazusa.or.jp/hayai-annotation/hayai_1.0.tar.gz
-wget ftp://ftp.kazusa.or.jp/hayai-annotation/hayai_1.0.tar.gz.md5
-
-# Recommended checksum to confirm the download was successful:
-md5sum -c hayai_1.0.tar.gz.md5
-
-# Must return *hayai_1.0.tar.gz.md5: OK*
-```
+Download zip file from GitHub
 
 ### Installing Hayai-Annotation Plants
 
@@ -43,11 +33,11 @@ md5sum -c hayai_1.0.tar.gz.md5
 
 $ R
 
-# Instructions to install R-packages dependencies
-> install.packages(c('shiny', 'DT'))
-
 # Install Hayai-Annotation Plants
 > install.packages("hayai_1.0.tar.gz")
+
+# Install database
+> db()
 ```
 
 ### Running Hayai-Annotation Plants
@@ -58,7 +48,6 @@ $ R
 
 $ R
 
-> library(shiny)
 > library(hayai)
 > hayai()
 # Browser page will open
