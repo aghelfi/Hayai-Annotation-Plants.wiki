@@ -63,8 +63,9 @@ $ R
 #### How to use
 Hayai-Annotation Plants [Tutorial](https://github.com/kdri-genomics/Hayai-Annotation-Plants/blob/08d58c3f2758b9fda4da00377087a92c9ef4317e/Hayai-Annotation%20Plants%20Tutorial.pdf)
       
-
 ***
-#### Sample Test
+#### Demo data is available [here](ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/sample.fasta)
+***
+#### Sample data used in the manuscript is available from Araport11
 ##### Arabidopsis thaliana representative peptide sequences 
 ###### [Araport11_genes.201606.pep.repr.fasta.gz](https://www.araport.org/downloads/Araport11_Release_201606/annotation)
