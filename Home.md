@@ -1,4 +1,4 @@
-## Instructions for **Hayai-Annotation Plants v1.0**
+# Instructions for **Hayai-Annotation Plants v1.0**
 
 ### Supported Platforms
 * Linux
@@ -6,6 +6,8 @@
 ### System Requirements
 * 64-bit
 * 8 GB (RAM)
+***
+
 ### Third-party
 Hayai-Annotation Plants requires a third-party software
 
@@ -22,27 +24,32 @@ mv usearch<version> usearch
 2. Install [R](https://cran.r-project.org/)
    - select your Platform [Linux or Mac OSX]
 
+***
 ### Obtaining and Installing Hayai-Annotation Plants
 
+##### Download Hayai-Annotation Plants (ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.tar.gz)
+
 ```
-# After installing R
+# Alternatively Hayai-Annotation Plants can be downloaded from command line:
+
+wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.tar.gz
+ 
+# After installing R, type R in the same directory of hayai_1.0.tar.gz file.
 
 $ R
 
-> install.packages("devtools")
-> library(devtools)
-> install_github("kdri-genomics/Hayai-Annotation-Plants")
+> install.packages("hayai_1.0.tar.gz")
 
 # Install database
 > library(hayai)
 > db()
 ```
-
+***
 ### Running Hayai-Annotation Plants
 
 
 ```
-# Make sure that usearch is in the same dir you type R
+# Make sure that USEARCH is in the same directory you type R
 
 $ R
 
@@ -50,6 +57,8 @@ $ R
 > hayai()
 # Browser page will open
 ```
+
+
 
 ***
 ### Sample Test
