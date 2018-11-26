@@ -14,7 +14,7 @@ Hayai-Annotation Plants requires a third-party software
 1. Download [USEARCH](https://www.drive5.com/usearch/download.html)
    - Please read and accept USEARCH licence agreement 
      - select your Platform [Linux or Mac OSX]
-     - recommended versions [v10.0.240 or v8.1.1861]
+     - recommended versions [v10.0.240]
 
 ```
 # Please change name usearch<version> to usearch
@@ -81,8 +81,6 @@ $ sudo chown -R <yourname> /usr/local/share/man/man8
 # Install  FTP
 $ brew install tnftp
 
-# Install  FTP server
-$ brew install tnftpd
 ```
 ***
 ### Running Hayai-Annotation Plants
