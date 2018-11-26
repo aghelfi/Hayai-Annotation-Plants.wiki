@@ -40,18 +40,48 @@ $ R
 
 > install.packages("hayai_1.0.tar.gz")
 
-# For Mac users, if you receive the following ERROR message:
+
+# Install database
+
+> library(hayai)
+> db()
+```
+##### For Mac users:
+
+```
+If you receive the following error message:
 ERROR: dependencies ‘shiny’, ‘DT’ are not available for package ‘hayai’
 
 Please, type:
 > install.packages("shiny")
 > install.packages("DT")
 > install.packages("hayai_1.0.tar.gz")
+```
 
+##### For Mac users, if this error message 'Couldn't connect to server'
 
-# Install database
-> library(hayai)
-> db()
+Please install FTP in your Mac, but first install homebrew to make it easy, thus type:
+
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+ 
+# After that install inetutils
+
+$ brew install inetutils
+
+# After that change the privilege of the following directory to allow FTP installation
+Type in the terminal window:
+
+$ whoami
+<yourname>
+
+$ sudo chown -R <yourname> /usr/local/share/man/man8
+
+# Install  FTP
+$ brew install tnftp
+
+# Install  FTP server
+$ brew install tnftpd
 ```
 ***
 ### Running Hayai-Annotation Plants
@@ -61,9 +91,9 @@ Please, type:
 # Make sure that USEARCH is in the same directory you type R
 
 $ R
-
 > library(hayai)
 > hayai()
+
 # Browser page will open
 ```
 
