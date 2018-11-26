@@ -40,6 +40,15 @@ $ R
 
 > install.packages("hayai_1.0.tar.gz")
 
+# For Mac users, if you receive the following ERROR message:
+ERROR: dependencies ‘shiny’, ‘DT’ are not available for package ‘hayai’
+
+Please, type:
+> install.packages("shiny")
+> install.packages("DT")
+> install.packages("hayai_1.0.tar.gz")
+
+
 # Install database
 > library(hayai)
 > db()
