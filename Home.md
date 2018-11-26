@@ -40,6 +40,7 @@ $ R
 
 > install.packages("hayai_1.0.tar.gz")
 
+# Please wait a little bit, it can a while to install.
 
 # Install database
 
