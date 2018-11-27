@@ -20,6 +20,18 @@ Hayai-Annotation Plants requires a third-party software
 # Please change name usearch<version> to usearch
 
 mv usearch<version> usearch
+
+# Make sure you can run usearch
+$ chmod 755 usearch
+
+# Test usearch with the following command
+$ ./usearch
+
+# You should see a message like the one below:
+usearch v10.0.240_i86osx32, 4.0Gb RAM (8.6Gb total), 4 cores
+(C) Copyright 2013-17 Robert C. Edgar, all rights reserved.
+http://drive5.com/usearch
+
 ```
 2. Install [R](https://cran.r-project.org/)
    - select your Platform [Linux or Mac OSX]
@@ -40,7 +52,7 @@ $ R
 
 > install.packages("hayai_1.0.tar.gz")
 
-# Please wait a little bit, it can a while to install.
+# Please wait a little bit, it can take a while to install.
 
 # Install database
 
