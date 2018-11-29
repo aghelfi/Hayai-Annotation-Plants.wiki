@@ -106,6 +106,9 @@ $ R
 > hayai()
 
 # Browser page will open
+
+# When all analysis are done, to end Hayai-Annotation Plants, please type:
+> q()
 ```
 
 
