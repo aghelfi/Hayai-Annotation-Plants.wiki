@@ -108,6 +108,7 @@ $ R
 # Browser page will open
 
 # When all analysis are done, to end Hayai-Annotation Plants, please type:
+Ctrl+C (terminal screen), then a prompt will show, then type:
 > q()
 ```
 
