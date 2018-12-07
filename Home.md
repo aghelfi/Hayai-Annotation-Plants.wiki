@@ -50,25 +50,21 @@ wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.tar.gz
 
 $ R
 
+# Install dependencies
+
+> install.packages("shiny")
+> install.packages("DT")
+
+# Install Hayai-Annotation Plants
+
 > install.packages("hayai_1.0.tar.gz")
 
-# Please wait a little bit, it can take a while to install.
+# Please wait a little bit, it can take a while to install (10 ~ 15 min).
 
 # Install database
 
 > library(hayai)
 > db()
-```
-##### For Mac users:
-
-```
-If you receive the following error message:
-ERROR: dependencies ‘shiny’, ‘DT’ are not available for package ‘hayai’
-
-Please, type:
-> install.packages("shiny")
-> install.packages("DT")
-> install.packages("hayai_1.0.tar.gz")
 ```
 
 ##### For Mac users, if this error message 'Couldn't connect to server'
