@@ -46,7 +46,7 @@ http://drive5.com/usearch
 
 wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.1.tar.gz
  
-# After installing R, type R in the same directory of hayai_1.0.tar.gz file.
+# After installing R, type R in the same directory of hayai_1.0.1.tar.gz file.
 
 $ R
 
@@ -57,7 +57,7 @@ $ R
 
 # Install Hayai-Annotation Plants
 
-> install.packages("hayai_1.0.tar.gz")
+> install.packages("hayai_1.0.1.tar.gz")
 
 # Please wait a little bit, it can take a while to install (10 ~ 15 min).
 
