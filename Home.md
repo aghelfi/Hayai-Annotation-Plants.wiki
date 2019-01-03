@@ -39,7 +39,7 @@ http://drive5.com/usearch
 ***
 ### Obtaining and Installing Hayai-Annotation Plants
 
-##### Download Hayai-Annotation Plants (ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.tar.gz)
+##### Download Hayai-Annotation Plants (ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.1.tar.gz)
 ###### Whenever possible use ETHERNET connection to install the database; they are 4 files with ~ 2GB each
 ```
 # Alternatively Hayai-Annotation Plants can be downloaded from command line:
