@@ -1,4 +1,4 @@
-# Instructions for **Hayai-Annotation Plants v1.0**
+# Instructions for **Hayai-Annotation Plants v1.0.1**
 
 ### Supported Platforms
 * Linux
