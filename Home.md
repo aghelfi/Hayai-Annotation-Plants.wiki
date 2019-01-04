@@ -25,7 +25,13 @@ mv usearch<version> usearch
 $ chmod 755 usearch
 
 # Test usearch with the following command
-$ ./usearch
+$ usearch
+
+# If there is a message:
+-bash: usearch: command not found
+
+# Please, create an alias:
+alias usearch=./usearch
 
 # You should see a message like the one below:
 usearch v10.0.240_i86osx32, 4.0Gb RAM (8.6Gb total), 4 cores
@@ -95,7 +101,7 @@ $ brew install tnftp
 
 
 ```
-# Make sure that USEARCH is in the same directory you type R
+# Make sure that USEARCH is in the same directory you type R; or create a symbolic link where usearch was installed (ln -s /Dir/with/executable/usearch usearch)
 
 $ R
 > library(hayai)
