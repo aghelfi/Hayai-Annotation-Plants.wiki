@@ -30,7 +30,7 @@ $ usearch
 # If there is a message:
 -bash: usearch: command not found
 
-# Please, create an alias:
+# Create an alias:
 alias usearch=./usearch
 
 # You should see a message like the one below:
@@ -101,7 +101,17 @@ $ brew install tnftp
 
 
 ```
-# Make sure that USEARCH is in the same directory you type R; or create a symbolic link where usearch was installed (ln -s /Dir/with/executable/usearch usearch)
+# Make sure that USEARCH is in the same directory you type R or proceed as explained below.
+
+# In order to make Hayai-Annotation Plants works in any directory, edit the file ~/.bash_profile and add the following line
+
+export PATH="/Dir/where/you/have/usearch:$PATH"
+
+# After that reload bash_profile
+
+$ source ~/.bash_profile
+
+# Start R
 
 $ R
 > library(hayai)
