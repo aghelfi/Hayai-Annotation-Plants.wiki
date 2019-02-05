@@ -8,8 +8,8 @@
 * 8 GB (RAM)
 ***
 
-### Third-party
-Hayai-Annotation Plants requires a third-party software
+### Dependencies
+Hayai-Annotation Plants requires USEARCH, for sequence alignment, and R software environment.
 
 1. Download [USEARCH](https://www.drive5.com/usearch/download.html)
    - Please read and accept USEARCH licence agreement 
