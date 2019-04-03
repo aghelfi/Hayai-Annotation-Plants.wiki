@@ -8,9 +8,9 @@
 * 8 GB (RAM)
 ***
 
-### Docker Hub
+### DockerHub
 * Windows users, please check Hayai-Annotation Plants on [DockerHub](https://cloud.docker.com/repository/docker/kazusa005/hayai-annotation-plants)
-
+***
 
 ### Dependencies
 Hayai-Annotation Plants requires USEARCH, for sequence alignment, and R software environment.
