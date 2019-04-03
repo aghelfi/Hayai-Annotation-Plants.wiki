@@ -9,7 +9,7 @@
 ***
 
 ### DockerHub
-* Windows users, please check Hayai-Annotation Plants on [DockerHub](https://cloud.docker.com/repository/docker/kazusa005/hayai-annotation-plants)
+* Windows users, please check Hayai-Annotation Plants on [DockerHub](https://hub.docker.com/r/kazusa005/hayai-annotation-plants)
 ***
 
 ### Dependencies
