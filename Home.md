@@ -8,8 +8,9 @@
 * 8 GB (RAM)
 ***
 
-### DockerHub
-* Windows users, please check Hayai-Annotation Plants on [DockerHub](https://hub.docker.com/r/kazusa005/hayai-annotation-plants)
+### DockerHub 
+#### There are license issues with USEARCH on Docker Container (we are working on a solution)
+* Windows users, please check Hayai-Annotation Plants on [DockerHub]
 ***
 
 ### Dependencies
