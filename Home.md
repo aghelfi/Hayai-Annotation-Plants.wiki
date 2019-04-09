@@ -8,10 +8,6 @@
 * 8 GB (RAM)
 ***
 
-### DockerHub 
-#### There are license issues with USEARCH on Docker Container (we are working on a solution)
-* Windows users, please check Hayai-Annotation Plants on [DockerHub]
-***
 
 ### Dependencies
 Hayai-Annotation Plants requires USEARCH, for sequence alignment, and R software environment.
