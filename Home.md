@@ -23,10 +23,10 @@ Hayai-Annotation Plants requires USEARCH, for sequence alignment, and R software
 mv usearch<version> usearch
 
 # Make sure you can run usearch
-$ chmod 755 usearch
+chmod +x usearch
 
 # Test usearch with the following command
-$ usearch
+usearch
 
 # If there is a message:
 -bash: usearch: command not found
@@ -55,23 +55,23 @@ wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.1.tar.gz
  
 # After installing R, type R in the same directory of hayai_1.0.1.tar.gz file.
 
-$ R
+R
 
 # Install dependencies
 
-> install.packages("shiny")
-> install.packages("DT")
+install.packages("shiny")
+install.packages("DT")
 
 # Install Hayai-Annotation Plants
 
-> install.packages("hayai_1.0.1.tar.gz")
+install.packages("hayai_1.0.1.tar.gz")
 
 # Please wait a little bit, it can take a while to install (10 ~ 15 min).
 
 # Install database
 
-> library(hayai)
-> db()
+library(hayai)
+db()
 ```
 
 ##### For Mac users, if this error message 'Couldn't connect to server'
@@ -79,22 +79,22 @@ $ R
 Please install FTP in your Mac, but first install homebrew to make it easy, thus type:
 
 ```
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
  
 # After that install inetutils
 
-$ brew install inetutils
+brew install inetutils
 
 # After that change the privilege of the following directory to allow FTP installation
 Type in the terminal window:
 
-$ whoami
+whoami
 <yourname>
 
-$ sudo chown -R <yourname> /usr/local/share/man/man8
+sudo chown -R <yourname> /usr/local/share/man/man8
 
 # Install  FTP
-$ brew install tnftp
+brew install tnftp
 
 ```
 ***
