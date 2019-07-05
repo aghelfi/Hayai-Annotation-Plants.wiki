@@ -1,4 +1,4 @@
-# Instructions for **Hayai-Annotation Plants v1.0.1**
+# Instructions for **Hayai-Annotation Plants v1.0.2**
 
 ### Supported Platforms
 * Linux
@@ -46,25 +46,20 @@ http://drive5.com/usearch
 ***
 ### Obtaining and Installing Hayai-Annotation Plants
 
-##### Download Hayai-Annotation Plants (ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.1.tar.gz)
-###### Whenever possible use ETHERNET connection to install the database; they are 4 files with ~ 2GB each
+##### Download Hayai-Annotation Plants (ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.2.tar.gz)
+###### Whenever possible use ETHERNET connection to install the database; they are 4 files with ~ 2.5 GB each
 ```
 # Alternatively Hayai-Annotation Plants can be downloaded from command line:
 
-wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.1.tar.gz
+wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.2.tar.gz
  
-# After installing R, type R in the same directory of hayai_1.0.1.tar.gz file.
+# After installing R, type R in the same directory of hayai_1.0.2.tar.gz file.
 
 R
 
-# Install dependencies
-
-install.packages("shiny")
-install.packages("DT")
-
 # Install Hayai-Annotation Plants
 
-install.packages("hayai_1.0.1.tar.gz")
+install.packages("hayai_1.0.2.tar.gz")
 
 # Please wait a little bit, it can take a while to install (10 ~ 15 min).
 
