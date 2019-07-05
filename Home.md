@@ -1,8 +1,8 @@
 # Instructions for **Hayai-Annotation Plants v1.0.2**
 
 ### Supported Platforms
-* Linux
 * Apple (MAC OSX)
+* Linux
 ### System Requirements
 * 64-bit
 * 8 GB (RAM)
@@ -14,7 +14,7 @@ Hayai-Annotation Plants requires USEARCH, for sequence alignment, and R software
 
 1. Download [USEARCH](https://www.drive5.com/usearch/download.html)
    - Please read and accept USEARCH licence agreement 
-     - select your Platform [Linux or Mac OSX]
+     - select your Platform [Mac OSX or Linux]
      - recommended versions [v10.0.240]
 
 ```
@@ -41,7 +41,11 @@ http://drive5.com/usearch
 
 ```
 2. Install [R](https://cran.r-project.org/)
-   - select your Platform [Linux or Mac OSX]
+   - select your Platform [Mac OSX or Linux]
+
+3. For Mac users, install:
+   - XQuartz
+   - Xcode
 
 ***
 ### Obtaining and Installing Hayai-Annotation Plants
