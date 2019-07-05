@@ -80,19 +80,13 @@ Please install FTP in your Mac, but first install homebrew to make it easy, thus
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
  
+# [Mojave; High Sierra] 
 # After that install inetutils
 
 brew install inetutils
 
-# After that change the privilege of the following directory to allow FTP installation
-Type in the terminal window:
+# [High Sierra]
 
-whoami
-<yourname>
-
-sudo chown -R <yourname> /usr/local/share/man/man8
-
-# Install  FTP
 brew install tnftp
 
 ```
