@@ -130,4 +130,4 @@ Hayai-Annotation Plants [Tutorial](https://github.com/kdri-genomics/Hayai-Annota
 ##### Arabidopsis thaliana representative peptide sequences 
 ###### [Araport11_genes.201606.pep.repr.fasta.gz](https://www.araport.org/downloads/Araport11_Release_201606/annotation)
 ***
-####### If you have any problem to install or run Hayai-Annotation Plants, please post in GitHub - Issues or email andreaghelfi@kazusa.or.jp
+###### If you have any problem to install or run Hayai-Annotation Plants, please post in GitHub - Issues or email andreaghelfi@kazusa.or.jp
