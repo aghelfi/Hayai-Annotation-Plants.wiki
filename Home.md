@@ -55,7 +55,12 @@ http://drive5.com/usearch
 ```
 # Alternatively Hayai-Annotation Plants can be downloaded from command line:
 
+curl -o hayai_1.0.2.tar.gz ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.2.tar.gz
+
+OR
 wget ftp://ftp.kazusa.or.jp/pub/hayai/hayai-annotation/plants/hayai_1.0.2.tar.gz
+
+
  
 # After installing R, type R in the same directory of hayai_1.0.2.tar.gz file.
 
